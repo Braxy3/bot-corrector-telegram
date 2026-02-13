@@ -2,7 +2,9 @@ import language_tool_python
 from telegram import Bot, Update
 from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTypes
 
-TOKEN = "1235456781290:AlBrAEJx9kdfjskdjfksjdfkujsdfksdjfm"
+import os
+
+TOKEN = os.getenv("TELEGRAM_TOKEN")
 
 tool = language_tool_python.LanguageTool('es')
 
